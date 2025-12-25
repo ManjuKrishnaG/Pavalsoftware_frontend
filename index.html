@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="./assets/images/navbar/fav icon.png" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js"
+    integrity="sha512-gBYquPLlR76UWqCwD06/xwal4so02RjIR0oyG1TIhSGwmBTRrIkQbaPehPF8iwuY9jFikDHMGEelt0DtY7jtvQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PavalSoftware</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4WVV02VYG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-V4WVV02VYG');
+  </script>
+
+  <!-- Google Tag Manager -->
+  <script>
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TNZP9PMT');
+  </script>
+  <!-- End Google Tag Manager -->
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TNZP9PMT"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <style>
+    .whatsapp-chat {
+      position: fixed;
+      top: 60%;
+      right: 0;
+      transform: translateY(-50%);
+      z-index: 9999;
+      width: 50px;
+      height: 185px;
+      background-color: #000000;
+      border-radius: 15px 0 0 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      writing-mode: sideways-lr;
+      text-orientation: mixed;
+      color: white;
+      font-size: 17px;
+      font-family: sans-serif;
+      text-decoration: none;
+      box-shadow: -2px 2px 10px rgba(0, 0, 0, 0.3);
+      background-size: 200% 200%;
+      transition: background-color 0.3s ease;
+    }
+
+    .whatsapp-chat:hover {
+      background: linear-gradient(270deg, #2ca008, #34d058, #2ca008, #34d058);
+      background-size: 400% 400%;
+      animation: waveFlow 3s ease infinite;
+    }
+
+    @keyframes waveFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .fa-whatsapp {
+      margin-top: 10px;
+      animation: iconFloat 2s ease-in-out infinite, iconGlow 1.5s ease-in-out infinite!important;
+    }
+
+    @keyframes iconFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes iconGlow {
+      0%, 100% {
+        text-shadow: 0 0 5px #2ca008, 0 0 10px #2ca008;
+        color: #ffffff;
+      }
+      50% {
+        text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88;
+        color: #ffffff;
+      }
+    }
+
+    @media (max-width:1024px) and (min-width:300px) {
+      .whatsapp-chat {
+        width: 40px !important;
+        height: 159px !important;
+        font-size: 14px !important;
+      }
+    }
+  </style>
+
+  <a href="https://api.whatsapp.com/send?phone=61449840901&text=Hi,%20I'm%20interested%20in%20your%20Web/App%20development%20services.%20Can%20you%20assist%20me?"
+    class="whatsapp-chat gap-1" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp fs-4"></i>
+    WhatsApp Now
+  </a>
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+</body>
+</html>

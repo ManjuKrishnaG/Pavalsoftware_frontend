@@ -1,0 +1,105 @@
+.pagination-circle .page-link {
+  border-radius: 50% !important;
+  width: 45px;
+  height: 45px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  color: #000;
+  background-color: transparent;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.pagination-circle .page-item.active .page-link {
+  border: 2px solid #000;
+  background-color: transparent;
+  color: #000;
+}
+
+.pagination-circle .page-item.disabled .page-link {
+  color: #999;
+  background-color: #f8f9fa;
+  border-color: #ddd;
+  cursor: default;
+}
+
+.cmnd-icon:hover {
+  cursor: pointer;
+}
+
+.blog-sec {
+  padding: 5%;
+  padding-top: 2%;
+  padding-bottom: 7%;
+}
+
+.about-btn {
+  background: var(--secondry) !important;
+  color: #fff !important;
+  border: none !important;
+  padding: 10px 20px !important;
+  border-radius: 50px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+
+.blog-all-img:hover {
+  transform: scale(1.05);
+}
+ 
+.blog-all-title:hover {
+  color: #28a745 !important;
+  /* Green color */
+}
+ 
+.blog-all-author:hover {
+  color: #28a745 !important;
+  /* Green color */
+}
+ 
+.blog-all-date:hover {
+  color: #28a745 !important;
+  /* Green color */
+}
+
+
+
+@media (max-width: 576px) {
+  .pagination-circle .page-link {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 500px) and (min-width: 320px) {
+  .blog-sec {
+    padding: 1% !important;
+  }
+
+  .blog-secimg{
+   height:50px!important;
+}
+.text-para{
+  font-size: 14px!important;
+}
+.blog-img-banner{
+  height: 150px !important;
+}
+}
+
+@media (max-width: 800px) and (min-width: 600px) {
+  .blog-sec {
+    padding: 5% !important;
+  }
+}
+
+@media (max-width: 1025px) and (min-width: 900px) {
+  .blog-sec {
+    padding: 2% !important;
+  }
+}

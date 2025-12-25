@@ -1,0 +1,276 @@
+.reach-wrapper {
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  padding: 60px 64px;
+}
+
+.reach-section {
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  max-width: 1440px;
+  height: 520px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   
+}
+
+.reach-card {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 80px;
+}
+
+.reach-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 40px;
+}
+
+.reach-left {
+  flex: 1;
+  color: var(--heading);
+}
+
+.reach-sub-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-weight: 600;
+  color: var(--para);
+  width: fit-content;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.reach-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.green-dot {
+  background: var(--primary);
+}
+
+.reach-title {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #f5f5f5;
+  max-width: 450px;
+}
+
+.reach-title1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #f5f5f5;
+  max-width: 450px;
+}
+
+.reach-para {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #fff;
+  max-width: 550px;
+}
+
+.reach-form-card {
+  width: 420px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-heading {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.reach-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reach-form input,
+.reach-form textarea {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 13px;
+  width: 100%;
+}
+
+.phone-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.country-code {
+  background: #f5f5f5;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #333;
+  white-space: nowrap;
+}
+
+.phone-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.country-code {
+  width: 120px; /* adjust as needed */
+  padding: 0.5rem;
+}
+
+input[name="phone"] {
+  flex: 1;
+  padding: 0.5rem;
+}
+
+.fs-error{
+  font-size: 10px!important;
+  margin-top: 0rem!important;
+}
+
+.phone-row input[type="tel"] {
+  flex: 1;
+}
+
+.reach-form button {
+  background: var(--heading);
+  border: none;
+  padding: 6px 24px;
+  border-radius: 50px;
+  color: #fff3f3;
+  font-weight: 600;
+  cursor: pointer;
+  margin: auto;
+  width: fit-content;
+  font-size: 14px;
+}
+
+.form-select{
+  --bs-form-select-bg-img: url(data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e)!important;
+  border-radius: 0%!important;
+  border: 0px solid none!important;
+  background-color: transparent!important;
+}
+
+
+@media (min-width: 1400px) {
+  .reach-wrapper {
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    padding: 60px 94px;
+  }
+}
+
+/* Responsive */
+@media (max-width: 995px) {
+  .reach-section {
+    height: auto;
+    padding: 30px;
+  }
+
+  .reach-card {
+    padding: 30px;
+  }
+
+  .reach-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .reach-form-card {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .reach-title {
+    text-align: center;
+  }
+
+  .reach-left {
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .reach-section {
+    padding: 20px 0px;
+  }
+  .reach-wrapper {
+    padding: 40px 20px;
+  }
+  .reach-title {
+    font-size: 25px;
+  }
+
+  .reach-title1 {
+    font-size: 25px;
+  }
+
+  .reach-para {
+    font-size: 13px;
+  }
+
+  .reach-form input,
+  .reach-form textarea {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .form-heading {
+    font-size: 16px;
+  }
+
+  .phone-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .country-code {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .phone-row input[type="tel"] {
+    width: 100%;
+  }
+}
+
+@media (max-width: 375px) {
+  .reach-card {
+    padding: 10px 10px;
+  }
+}

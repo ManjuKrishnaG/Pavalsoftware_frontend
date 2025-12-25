@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+  overflow-x: hidden !important;
+  font-family: "poppins" !important;
+  background-color: #F2F2F2!important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --primary: #8FDC24;
+  --secondry:#000;
+  --card:#ffff;
+  --green2:#8EC440;
+  --para:#535353;
+}
+
+body {
+  overflow-x: hidden !important;
+  font-family: "Poppins", sans-serif !important;
+  padding-top: 80px;
+}
+
+
+:root {
+  --bgColor:#F2F2F2;
+  --primary: #8FDC24;
+  --secondry:#000;
+  --card:#ffff;
+  --green2:#8EC440;
+  --heading:#1E1E1E;
+  --para:#535353;
+}
+
+.header{
+  margin-top: -50px!important;
+}
+
+.bg-green {
+  background-color: #8EC440;
+}
+
+.text-green {
+  color: #8EC440;
+}
+
+.fs-p{
+  font-size: 14px;
+}
+
+.font-weight{
+  font-weight: 400;
+}
+
+.button-1:hover{
+    color:#8FDC24!important;
+}
+
+.button-2:hover{
+    color:#000000!important;
+    background-color: #8EC440!important;
+    border-color: #8EC440!important;
+}
+.button-3:hover{
+    color:#8FDC24!important;
+}
+
+
+
+
+@media (width:1024px) {
+    .nav-item a{
+    font-size:13px!important;
+}
+}

@@ -1,0 +1,619 @@
+.portfolio-img {
+  width: 100%;
+  max-width: 120%;
+  transform: scale(1.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.portfolio-banner-container-wrapper {
+  padding: 0 24px;
+  height: fit-content !important;
+}
+
+.portfolio-img:hover {
+  transform: scale(1.15);
+}
+
+.portfolio-wrapper {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  margin: 50px auto;
+}
+
+.portfolio-img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.portfolio-fan-wrapper {
+  position: relative;
+  width: 500px;
+  height: 350px;
+  margin: 50px auto;
+  display: flex;
+}
+
+.portfolio-card {
+  position: absolute;
+  top: 0;
+  width: 340px;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s, z-index 0.3s;
+  transform-origin: bottom center;
+}
+
+.card-1 {
+  transform: translate(-300px, 80px) rotate(-15deg);
+  z-index: 1;
+  cursor: pointer;
+}
+.card-2 {
+  transform: translate(-200px, 40px) rotate(-10deg);
+  z-index: 2;
+  cursor: pointer;
+}
+.card-3 {
+  transform: translateX(0px) rotate(0deg);
+  z-index: 3;
+  cursor: pointer;
+}
+.card-4 {
+  transform: translate(200px, 40px) rotate(10deg);
+  z-index: 2;
+  cursor: pointer;
+}
+.card-5 {
+  transform: translate(300px, 80px) rotate(15deg);
+  z-index: 1;
+  cursor: pointer;
+}
+
+.card-5:hover {
+  transform: translate(350px, 80px) rotate(15deg) scale(1.2);
+  z-index: 2;
+}
+
+.card-4:hover {
+  transform: translate(240px, 40px) rotate(10deg) scale(1.2);
+  z-index: 3;
+}
+
+.card-3:hover {
+  transform: scale(1.1);
+  z-index: 4;
+}
+
+.card-2:hover {
+  transform: translate(-240px, 40px) rotate(-10deg) scale(1.2);
+  z-index: 5;
+}
+
+.card-1:hover {
+  transform: translate(-365px, 80px) rotate(-15deg) scale(1.2);
+  z-index: 6;
+}
+
+.projects-col {
+  background-color: #f6f8fa;
+  cursor: pointer;
+  transition: all 0.3s linear;
+}
+
+.projects-icon {
+  background-color: #1c1c1c;
+  width: 60px;
+  height: 60px;
+}
+
+.projects-col:hover {
+  background-color: #1c1c1c;
+  color: #f6f8fa;
+}
+
+.projects-col:hover .projects-icon {
+  border: 1px solid #f6f8fa;
+}
+.portfolio-partner {
+  padding: 80px 20px 40px 20px;
+}
+
+.fade-card {
+  animation: fadeIncard 0.6s ease-in-out;
+}
+
+.card-titleprot{
+  font-size: 20px ;
+}
+ 
+@keyframes fadeIncard {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1100px) {
+  .portfolio-partner {
+    padding: 20px 20px 40px 20px;
+  }
+}
+
+@media (max-width: 975px) {
+    .portfolio-partner {
+    padding: 20px 20px 40px 20px;
+  }
+  .portfolio-fan-wrapper {
+    height: 250px;
+  }
+
+  .card-titleprot{
+  font-size: 15px ;
+}
+
+}
+@media (max-width: 576px) {
+  .portfolio-fan-wrapper {
+    height: 150px;
+  }
+
+    .card-titleprot{
+  font-size: 15px ;
+}
+
+.grid-row{
+  display:flex;
+  flex-direction: column!important;
+}
+}
+@media (max-width: 320px) {
+  .portfolio-fan-wrapper {
+    height: 120px;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 800px) {
+  .portfolio-card {
+    position: absolute;
+    top: 0;
+    width: 260px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, z-index 0.3s;
+    transform-origin: bottom center;
+  }
+
+  .card-1 {
+    transform: translate(-260px, 80px) rotate(-15deg);
+    z-index: 1;
+  }
+  .card-2 {
+    transform: translate(-120px, 40px) rotate(-10deg);
+    z-index: 2;
+  }
+  .card-3 {
+    transform: translateX(0px) rotate(0deg);
+    z-index: 3;
+  }
+  .card-4 {
+    transform: translate(120px, 40px) rotate(10deg);
+    z-index: 2;
+  }
+  .card-5 {
+    transform: translate(250px, 80px) rotate(15deg);
+    z-index: 1;
+  }
+}
+
+@media (max-width: 768px) and (min-width: 700px) {
+  .portfolio-card {
+    position: absolute;
+    top: 0;
+    width: 190px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, z-index 0.3s;
+    transform-origin: bottom center;
+  }
+
+  .card-1 {
+    transform: translate(-230px, 80px) rotate(-15deg);
+    z-index: 1;
+  }
+  .card-2 {
+    transform: translate(-120px, 40px) rotate(-10deg);
+    z-index: 2;
+  }
+  .card-3 {
+    transform: translateX(0px) rotate(0deg);
+    z-index: 3;
+  }
+  .card-4 {
+    transform: translate(120px, 40px) rotate(10deg);
+    z-index: 2;
+  }
+  .card-5 {
+    transform: translate(230px, 80px) rotate(15deg);
+    z-index: 1;
+  }
+
+  .card-5:hover {
+    transform: translate(200px, 80px) rotate(15deg) scale(1.2);
+    z-index: 2;
+  }
+
+  .card-4:hover {
+    transform: translate(40px, 40px) rotate(10deg) scale(1.2);
+    z-index: 3;
+  }
+
+  .card-3:hover {
+    transform: scale(1.1);
+    z-index: 4;
+  }
+
+  .card-2:hover {
+    transform: translate(-40px, 40px) rotate(-10deg) scale(1.2);
+    z-index: 5;
+  }
+
+  .card-1:hover {
+    transform: translate(-165px, 80px) rotate(-15deg) scale(1.2);
+    z-index: 6;
+  }
+}
+
+@media (max-width: 699px) and (min-width: 400px) {
+  .portfolio-card {
+    position: absolute;
+    top: 0;
+    width: 144px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, z-index 0.3s;
+    transform-origin: bottom center;
+  }
+
+  .portfolio-fan-wrapper {
+    width: 50px;
+  }
+
+  .card-1 {
+    transform: translate(-100px, 80px) rotate(-15deg);
+    z-index: 1;
+  }
+  .card-2 {
+    transform: translate(-90px, 40px) rotate(-10deg);
+    z-index: 2;
+  }
+  .card-3 {
+    transform: translateX(0px) rotate(0deg);
+    z-index: 3;
+  }
+  .card-4 {
+    transform: translate(90px, 40px) rotate(10deg);
+    z-index: 2;
+  }
+  .card-5 {
+    transform: translate(100px, 80px) rotate(15deg);
+    z-index: 1;
+  }
+  .card-5:hover {
+    transform: translate(100px, 80px) rotate(15deg) scale(1.2);
+    z-index: 3;
+  }
+
+  .card-4:hover {
+    transform: translate(40px, 40px) rotate(10deg) scale(1.2);
+    z-index: 3;
+  }
+
+  .card-3:hover {
+    transform: scale(1.1);
+    z-index: 4;
+  }
+
+  .card-2:hover {
+    transform: translate(-40px, 40px) rotate(-10deg) scale(1.2);
+    z-index: 5;
+  }
+
+  .card-1:hover {
+    transform: translate(-65px, 80px) rotate(-15deg) scale(1.2);
+    z-index: 6;
+  }
+}
+
+@media (max-width: 399px) and (min-width: 350px) {
+  .portfolio-card {
+    position: absolute;
+    top: 0;
+    width: 135px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, z-index 0.3s;
+    transform-origin: bottom center;
+  }
+
+  .portfolio-fan-wrapper {
+    width: 50px;
+  }
+
+  .card-1 {
+    transform: translate(-80px, 80px) rotate(-15deg);
+    z-index: 1;
+  }
+  .card-2 {
+    transform: translate(-70px, 40px) rotate(-10deg);
+    z-index: 2;
+  }
+  .card-3 {
+    transform: translateX(0px) rotate(0deg);
+    z-index: 3;
+  }
+  .card-4 {
+    transform: translate(70px, 40px) rotate(10deg);
+    z-index: 2;
+  }
+  .card-5 {
+    transform: translate(80px, 80px) rotate(15deg);
+    z-index: 1;
+  }
+  .card-5:hover {
+    transform: translate(100px, 80px) rotate(15deg) scale(1.2);
+    z-index: 3;
+  }
+
+  .card-4:hover {
+    transform: translate(40px, 40px) rotate(10deg) scale(1.2);
+    z-index: 3;
+  }
+
+  .card-3:hover {
+    transform: scale(1.1);
+    z-index: 4;
+  }
+
+  .card-2:hover {
+    transform: translate(-40px, 40px) rotate(-10deg) scale(1.2);
+    z-index: 5;
+  }
+
+  .card-1:hover {
+    transform: translate(-65px, 80px) rotate(-15deg) scale(1.2);
+    z-index: 6;
+  }
+}
+
+@media (max-width: 345px) and (min-width: 300px) {
+  .portfolio-card {
+    position: absolute;
+    top: 0;
+    width: 108px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, z-index 0.3s;
+    transform-origin: bottom center;
+  }
+
+  .portfolio-fan-wrapper {
+    width: 50px;
+  }
+
+  .card-1 {
+    transform: translate(-80px, 80px) rotate(-15deg);
+    z-index: 1;
+  }
+  .card-2 {
+    transform: translate(-70px, 40px) rotate(-10deg);
+    z-index: 2;
+  }
+  .card-3 {
+    transform: translateX(0px) rotate(0deg);
+    z-index: 3;
+  }
+  .card-4 {
+    transform: translate(70px, 40px) rotate(10deg);
+    z-index: 2;
+  }
+  .card-5 {
+    transform: translate(80px, 80px) rotate(15deg);
+    z-index: 1;
+  }
+  .card-5:hover {
+    transform: translate(100px, 80px) rotate(15deg) scale(1.2);
+    z-index: 3;
+  }
+
+  .card-4:hover {
+    transform: translate(40px, 40px) rotate(10deg) scale(1.2);
+    z-index: 3;
+  }
+
+  .card-3:hover {
+    transform: scale(1.1);
+    z-index: 4;
+  }
+
+  .card-2:hover {
+    transform: translate(-40px, 40px) rotate(-10deg) scale(1.2);
+    z-index: 5;
+  }
+
+  .card-1:hover {
+    transform: translate(-65px, 80px) rotate(-15deg) scale(1.2);
+    z-index: 6;
+  }
+}
+
+@media (max-width: 932px) and (min-width: 430px) {
+  .portfolio-card {
+    position: absolute;
+    top: 0;
+    width: 190px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, z-index 0.3s;
+    transform-origin: bottom center;
+  }
+
+  .card-1 {
+    transform: translate(-230px, 80px) rotate(-15deg);
+    z-index: 1;
+  }
+  .card-2 {
+    transform: translate(-120px, 40px) rotate(-10deg);
+    z-index: 2;
+  }
+  .card-3 {
+    transform: translateX(0px) rotate(0deg);
+    z-index: 3;
+  }
+  .card-4 {
+    transform: translate(120px, 40px) rotate(10deg);
+    z-index: 2;
+  }
+  .card-5 {
+    transform: translate(230px, 80px) rotate(15deg);
+    z-index: 1;
+  }
+
+  .card-5:hover {
+    transform: translate(200px, 80px) rotate(15deg) scale(1.2);
+    z-index: 2;
+  }
+
+  .card-4:hover {
+    transform: translate(40px, 40px) rotate(10deg) scale(1.2);
+    z-index: 3;
+  }
+
+  .card-3:hover {
+    transform: scale(1.1);
+    z-index: 4;
+  }
+
+  .card-2:hover {
+    transform: translate(-40px, 40px) rotate(-10deg) scale(1.2);
+    z-index: 5;
+  }
+
+  .card-1:hover {
+    transform: translate(-165px, 80px) rotate(-15deg) scale(1.2);
+    z-index: 6;
+  }
+}
+
+
+/* .portfolio-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 16px;
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+}
+
+.portfolio-card .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+  transition: background 0.3s;
+} */
+
+.grid-sec {
+  cursor: pointer;
+}
+.text-lines p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0;
+}
+.hover-center-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  /* background: rgba(0, 0, 0, 0.6); */
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+
+.hover-center-content {
+  width: 80%;
+  max-width: 500px;
+  height: 380px;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 0 10px rgba(80, 77, 77, 0.2);
+  pointer-events: none;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.hover-center-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  border-radius: 12px;
+}
+
+.hover-overlay-text {
+  position: relative;
+  z-index: 2;
+  padding: 12px 16px;
+  text-align: left;
+  width: 100%;
+  color: white;
+  font-size: 24px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

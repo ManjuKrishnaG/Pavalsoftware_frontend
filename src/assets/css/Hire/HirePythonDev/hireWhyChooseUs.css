@@ -1,0 +1,106 @@
+.hire-whychoose-section {
+  padding: 64px;
+  background: var(--bgColor);
+}
+
+.whychoose-container {
+  max-width: 1600px;
+  margin: auto;
+}
+
+.section-subheading {
+  font-weight: 400;
+  font-size: 1.8rem;
+  color: #222;
+}
+
+.whychoose-card {
+  padding: 32px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  height: 100%;
+  transition: all 0.5s ease;
+  cursor:pointer;
+}
+
+.whychoose-card:hover{
+    background: var(--heading);
+}
+
+.whychoose-card:hover p{
+    color: var(--bgColor);
+}
+
+.whychoose-card:hover.whychoose-card h5{
+ color: var(--bgColor);
+}
+
+.whychoose-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 16px;
+  object-fit: contain;
+}
+
+.whychoose-card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+}
+
+.whychoose-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.green-dot-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  background: #fff;
+  padding: 8px 16px;
+  border-radius: 30px;
+  width: fit-content;
+  color: #444;
+}
+
+.green-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary, #0f9d58);
+}
+
+@media (max-width: 995px) {
+  .hire-whychoose-section {
+    padding: 32px;
+  }
+
+  
+.section-subheading {
+  font-weight: 400;
+  font-size: 1.3rem;
+  color: #222;
+}
+
+}
+
+@media (max-width: 576px) {
+  .hire-whychoose-section {
+    padding: 20px;
+  }
+
+}
+
+@media (max-width: 330px) {
+.section-subheading {
+  font-weight: 400;
+  font-size: 1rem;
+  color: #222;
+}
+
+}

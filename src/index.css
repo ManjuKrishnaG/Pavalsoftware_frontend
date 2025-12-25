@@ -1,0 +1,17 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  --bgColor  : #F2F2F2;
+  --primary: #8FDC24;
+  --secondry: #000;
+  --card: #fff;
+  --green2: #8EC440;
+  --heading: #1E1E1E;
+  --para: #535353;
+}
+
+body{
+  overflow-x: hidden !important;
+  font-family: "Inter", sans-serif !important;
+}

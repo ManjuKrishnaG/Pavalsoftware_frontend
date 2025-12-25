@@ -1,0 +1,17 @@
+.hire-python-hero {
+  padding: 64px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+@media (max-width: 995px) {
+  .hire-python-hero {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hire-python-hero {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,90 @@
+.hire-python-intro-section {
+  padding: 64px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.img-col-left,
+.img-col-right {
+  height: 500px;
+}
+
+.img1python {
+  height: 60%;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.img2python {
+  height: 40%;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.img3python {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.green-dot-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  background: #fff;
+  padding: 8px 16px;
+  border-radius: 30px;
+  width: fit-content;
+  color: #444;
+}
+
+.green-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary, #0f9d58);
+}
+
+.custom-black-btn {
+  padding: 12px 24px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  width: fit-content;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.custom-black-btn:hover {
+  background: #222;
+  color:#8FDC24!important;
+}
+
+@media (max-width: 1100px) {
+  .img-col-left,
+  .img-col-right {
+    height: 600px;
+  }
+}
+
+@media (max-width: 995px) {
+  .hire-python-intro-section {
+    padding: 32px;
+  }
+
+  .img-col-left,
+  .img-col-right {
+    height: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .hire-python-intro-section {
+    padding: 20px;
+  }
+}
